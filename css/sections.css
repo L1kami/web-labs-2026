@@ -1,0 +1,118 @@
+.materials__inner {
+  display: grid;
+  min-height: 398px;
+  grid-template-columns: 1.29fr 1fr;
+  align-items: stretch;
+}
+
+.materials__copy {
+  align-self: center;
+  padding-block: 48px;
+  padding-right: clamp(36px, 7vw, 82px);
+}
+
+.materials__title,
+.innovation__title {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.materials__text {
+  max-width: 525px;
+  margin: 10px 0 40px;
+  color: var(--color-body);
+  line-height: 26px;
+}
+
+.materials__link {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  padding: 4px 13px;
+  border: 1px solid var(--color-outline);
+  border-radius: 4px;
+  color: #606b74;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.materials__link:hover {
+  transform: translateY(-2px);
+  background: var(--color-deep);
+  color: #fff;
+}
+
+.materials__image {
+  min-height: 398px;
+  background: #a68e76 url("../images/IMG.png") center / cover no-repeat;
+}
+
+.innovation {
+  background: var(--color-deep);
+  color: #fff;
+}
+
+.innovation__inner {
+  min-height: 312px;
+  padding-block: 62px 56px;
+}
+
+.innovation__columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(38px, 4.4vw, 72px);
+  margin-top: 10px;
+}
+
+.innovation__text {
+  margin: 0;
+  color: rgb(255 255 255 / 74%);
+  line-height: 26px;
+}
+
+.features__inner {
+  display: grid;
+  min-height: 532px;
+  grid-template-columns: 0.96fr 1fr;
+  align-items: center;
+  gap: clamp(48px, 7.5vw, 76px);
+  padding-block: 54px;
+}
+
+.features__image {
+  aspect-ratio: 1 / 1;
+  background: #87908c url("../images/IMG%20(1).png") center / cover no-repeat;
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 5vw, 62px);
+  row-gap: 30px;
+}
+
+
+
+
+
+
+
+.feature-card__title {
+  margin: 0 0 3px;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.feature-card:hover .feature-card__title {
+  transform: translateX(3px);
+  color: #768b82;
+}
+
+.feature-card__text {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.85;
+}

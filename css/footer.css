@@ -1,0 +1,38 @@
+.site-footer {
+  background: var(--color-deep);
+  color: #fff;
+}
+
+.site-footer__inner {
+  display: flex;
+  width: min(calc(100% - 100px), 1300px);
+  min-height: 94px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.site-footer__email,
+.site-footer__link {
+  color: rgb(255 255 255 / 68%);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.site-footer__email:hover,
+.site-footer__link:hover {
+  color: #fff;
+}
+
+.site-footer__brand {
+  font-size: 19px;
+}
+
+.site-footer__brand .brand__icon {
+  width: 32px;
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 30px;
+}
