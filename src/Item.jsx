@@ -1,7 +1,11 @@
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import Loader from './Loader';
 import PrimaryButton from './PrimaryButton';
+import RequestError from './RequestError';
 import SensorGallery from './SensorGallery';
+import { getSensor } from './sensorApi';
+import { useApiRequest } from './useApiRequest';
 
 function SensorDetails({ sensor }) {
   const [saved, setSaved] = useState(false);
@@ -32,15 +36,20 @@ function SensorDetails({ sensor }) {
   </div>;
 }
 
-export default function Item({ sensors }) {
+export default function Item() {
   const { id } = useParams();
-  const sensor = sensors.find(entry => String(entry.id) === id);
+  const load = useCallback(signal => getSensor(id, signal), [id]);
+  const { data: sensor, loading, error, retry } = useApiRequest(load);
 
   return <main className="wrap item section">
     <Link to="/catalog" className="back-link">← Catalog</Link>
-    {sensor ? <SensorDetails key={sensor.id} sensor={sensor} /> : <>
-      <h1>Sensor not found</h1>
-      <p>Choose an available sensor in the catalog.</p>
+    {loading && <Loader message="Loading sensor…" />}
+    {error && <RequestError message="Could not load this sensor." retry={retry} />}
+    {!loading && !error && <>
+      {sensor ? <SensorDetails key={sensor.id} sensor={sensor} /> : <>
+        <h1>Sensor not found</h1>
+        <p>Choose an available sensor in the catalog.</p>
+      </>}
     </>}
   </main>;
 }

@@ -24,7 +24,7 @@ h1 { font-size: clamp(2.2rem, 6vw, 4.3rem); letter-spacing: -.045em; }
 .section, .catalog { padding-block: 2.5rem; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
 .card { display: flex; flex-direction: column; align-items: stretch; background: #fff; border: 1px solid #dce7e3; padding: 1rem; border-radius: 1rem; }
-.card-image { position: relative; overflow: hidden; aspect-ratio: 4 / 3; border-radius: .65rem; margin-bottom: 1rem; }
+.card-image { position: relative; overflow: hidden; aspect-ratio: 6 / 5; border-radius: .65rem; margin-bottom: 1rem; }
 .card-image .sensor-image { position: absolute; top: 50%; translate: 0 -50%; }
 .card-description { margin: 0; }
 .card dl { margin-top: auto; padding-top: 1rem; }
@@ -40,11 +40,19 @@ h1 { font-size: clamp(2.2rem, 6vw, 4.3rem); letter-spacing: -.045em; }
 .controls { align-items: end; gap: 1rem; margin-top: 1.25rem; padding: 1rem; background: #fff; border: 1px solid #dce7e3; border-radius: 1rem; }
 .field { display: grid; gap: .3rem; }
 .field select, .field input { padding: .55rem; font: inherit; border: 1px solid #8da69f; border-radius: .45rem; background: #fff; color: inherit; }
+.search-field { flex: 1 1 15rem; }
+.search-field input { width: 100%; min-width: 0; }
 .price-field input { width: 7rem; }
 .filter-actions { display: flex; gap: .5rem; align-items: center; }
 .text-button { border: 0; background: none; color: #075c50; cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .filter-error { flex-basis: 100%; color: #a02b36; margin: 0; }
 .result-count { margin-top: 0; color: #465e57; }
+.loader { display: flex; align-items: center; gap: .7rem; padding-block: .75rem; color: #465e57; }
+.spinner { width: 1.4rem; height: 1.4rem; border: .2rem solid #c4ded5; border-top-color: #075c50; border-radius: 50%; animation: spin .8s linear infinite; }
+.request-error { padding-bottom: 1.25rem; }
+.request-error p { color: #a02b36; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
 .back-link { display: inline-block; margin-bottom: 1rem; color: #075c50; text-underline-offset: .25em; }
 .item-card { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); padding: clamp(1rem, 3vw, 2.25rem); border: 1px solid #dce7e3; border-radius: 1.25rem; background: #fff; }
 .gallery-frame, .gallery-thumb { position: relative; overflow: hidden; border-radius: .75rem; }

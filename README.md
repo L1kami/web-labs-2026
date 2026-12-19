@@ -1,10 +1,10 @@
-# Лабораторна робота №8. Фільтри та сторінка датчика
+# Лабораторна робота №9. Серверна фільтрація через Axios
 
-[Відкрити сайт](https://ymatviiv-web-2026-lab-8.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
+[Відкрити сайт](https://ymatviiv-web-2026-lab-9.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
 
 ## Локальний запуск
 
-Виконайте npm ci, потім npm start. Відкрийте http://localhost:3000.
+Виконайте npm ci, npm run build і npm run serve. Відкрийте http://127.0.0.1:4000.
 
 ## Перевірка
 

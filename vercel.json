@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/sensors/:item",
+      "destination": "/api/sensors?item=:item"
+    },
+    {
       "source": "/catalog",
       "destination": "/index.html"
     },
