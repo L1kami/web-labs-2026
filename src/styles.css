@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 system-ui, sans-serif; color: #192d35; background: #f5f8f7; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.wrap { width: min(100% - 2rem, 70rem); margin-inline: auto; }
+.site-header, .site-footer { background: #fff; padding-block: 1.15rem; border-block: 1px solid #dce7e3; }
+.header-row, nav, .controls { display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; }
+.header-row { justify-content: space-between; }
+.brand { font-size: 1.25rem; }
+nav a { color: inherit; text-underline-offset: .25em; }
+nav [aria-current="page"] { color: #075c50; font-weight: 700; }
+.hero { margin-top: 2rem; padding: clamp(1.5rem, 6vw, 4rem); background: #e0f0e9; border-radius: 1.5rem; display: grid; grid-template-columns: 2fr 1fr; align-items: center; gap: 2rem; }
+h1, h2, h3 { line-height: 1.18; margin: 0 0 .65rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.3rem); letter-spacing: -.045em; }
+.hero p { max-width: 36rem; margin-bottom: 1.5rem; }
+.sensor-display { width: min(100%, 12rem); aspect-ratio: 1; justify-self: center; border-radius: 27%; background: #fff; box-shadow: 0 1rem 2.5rem #08463c28, inset 0 0 0 1px #c4ded5; display: flex; gap: .5rem; align-items: center; justify-content: center; }
+.sensor-display span { width: .6rem; height: .6rem; border-radius: 50%; background: #087263; }
+.sensor-display span + span { background: #a6c9be; }
+.section, .catalog { padding-block: 2.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.card { background: #fff; border: 1px solid #dce7e3; padding: 1.25rem; border-radius: 1rem; }
+.brand-label { margin: 0 0 .35rem; color: #37665e; font-size: .9rem; }
+.card dl div { display: flex; justify-content: space-between; gap: .5rem; }
+.card dd { margin: 0; font-weight: 600; }
+.button { display: inline-block; background: #075c50; color: white; padding: .6rem 1rem; border-radius: .65rem; border: 0; text-decoration: none; font: inherit; font-weight: 650; }
+.button:disabled { background: #e7efec; color: #465e57; }
+a.button:hover { background: #084439; }
+.controls { align-items: end; margin-top: 1.25rem; }
+.field { display: grid; gap: .3rem; }
+.field select, .field input { padding: .55rem; font: inherit; border: 1px solid #8da69f; border-radius: .45rem; background: #fff; color: inherit; }
+.site-footer { color: #465e57; }
+@media (max-width: 38rem) { .hero { grid-template-columns: 1fr; } .sensor-display { display: none; } }
