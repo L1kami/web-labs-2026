@@ -9,19 +9,20 @@
 <body>
     <header class="site-header"><div class="container header-content"><a class="brand" href="index.html">Smart Sensors</a><nav aria-label="Main navigation"><a href="index.html">View sensors</a><a href="create.html">Create sensor</a><a class="active" href="edit.html">Edit sensor</a></nav></div></header>
     <main class="container form-page">
-        <p class="eyebrow">Laboratory work 4</p><h1>Edit a smart sensor</h1><p class="intro">This UI demonstrates editing and validation. No backend update is required.</p>
+        <p class="eyebrow">Laboratory work 5</p><h1>Edit a smart sensor</h1><p class="intro">Select a sensor, edit its details and save changes to the server.</p>
         <form class="sensor-form" id="edit-form" novalidate>
+            <label class="field sensor-picker" for="sensor-select"><span>Select sensor</span><select id="sensor-select" disabled><option value="">Loading sensors...</option></select></label>
             <div class="form-grid">
-                <label class="field" for="id"><span>ID</span><input id="id" name="id" type="number" min="1" step="1" required></label>
+                <label class="field" for="id"><span>ID</span><input id="id" name="id" type="number" min="1" step="1" required readonly></label>
                 <label class="field" for="name"><span>Name</span><input id="name" name="name" type="text" minlength="2" required></label>
                 <label class="field" for="brand"><span>Brand</span><input id="brand" name="brand" type="text" minlength="2" required></label>
                 <label class="field" for="power_usage"><span>Power usage (W)</span><input id="power_usage" name="power_usage" type="number" min="0" max="10000" step="0.1" required></label>
                 <label class="field" for="price"><span>Price (USD)</span><input id="price" name="price" type="number" min="0" max="1000000" step="0.01" required></label>
             </div>
-            <div class="form-actions"><a class="button button-quiet" href="index.html">Cancel</a><button class="button button-primary" type="submit">Save changes</button></div>
+            <div class="form-actions"><a class="button button-quiet" href="index.html">Cancel</a><button class="button button-primary" type="submit" disabled>Save changes</button></div>
         </form>
     </main>
-    <div class="modal-backdrop" id="error-modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" type="button" aria-label="Close error message">&times;</button><p class="eyebrow">Validation error</p><h2 id="modal-title">Please check your input</h2><p id="modal-message"></p><button class="button button-primary" id="modal-ok" type="button">Okay</button></section></div>
+    <div class="modal-backdrop" id="error-modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" type="button" aria-label="Close error message">&times;</button><p class="eyebrow">Notification</p><h2 id="modal-title">Smart Sensors</h2><p id="modal-message"></p><button class="button button-primary" id="modal-ok" type="button">Okay</button></section></div>
     <script src="js/app.js"></script>
 </body>
 </html>

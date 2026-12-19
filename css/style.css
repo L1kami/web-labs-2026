@@ -315,3 +315,11 @@ select:focus {
         grid-column: auto;
     }
 }
+
+/* Lab 5: CRUD actions and edit selection. */
+.card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.button-danger { color: #ad263b; background: #fff0f2; }
+.button-danger:hover { background: #fbdce1; }
+.button:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.sensor-picker { margin-bottom: 20px; }
+input[readonly] { background: var(--background); }

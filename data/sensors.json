@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Air Quality Sensor",
+    "brand": "Airthings",
+    "power_usage": 2.5,
+    "price": 125.99
+  },
+  {
+    "id": 2,
+    "name": "Smart Temperature Hub",
+    "brand": "Netatmo",
+    "power_usage": 1.2,
+    "price": 89.5
+  },
+  {
+    "id": 3,
+    "name": "Water Leak Detector",
+    "brand": "Aqara",
+    "power_usage": 0.8,
+    "price": 34.99
+  },
+  {
+    "id": 4,
+    "name": "Motion & Light Sensor",
+    "brand": "Philips Hue",
+    "power_usage": 1.5,
+    "price": 49
+  },
+  {
+    "id": 5,
+    "name": "Energy Monitor",
+    "brand": "Shelly",
+    "power_usage": 3.8,
+    "price": 74.95
+  }
+]

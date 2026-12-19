@@ -1,0 +1,8 @@
+{
+  "name": "smart-sensors-lab-5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRUD JavaScript App: Backend",
+  "scripts": { "start": "node sensor-server.js", "test": "node --test server.test.js" },
+  "engines": { "node": ">=18" }
+}
