@@ -1,0 +1,26 @@
+.sensor-image {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #d8e5e0 url('../../assets/sensors-studio.png') var(--photo-x, 0%) var(--photo-y, 0%) /
+    300% 200% no-repeat;
+}
+.sensor-image[data-photo='temperature'] {
+  --photo-x: 50%;
+}
+.sensor-image[data-photo='water'] {
+  --photo-x: 100%;
+}
+.sensor-image[data-photo='motion'] {
+  --photo-y: 100%;
+}
+.sensor-image[data-photo='energy'] {
+  --photo-x: 50%;
+  --photo-y: 100%;
+}
+.sensor-image[data-photo='collection'] {
+  --photo-x: 100%;
+  --photo-y: 100%;
+}
+.sensor-image[data-zoom] {
+  transform: scale(1.5);
+}

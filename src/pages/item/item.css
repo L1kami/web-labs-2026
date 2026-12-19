@@ -1,0 +1,133 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  text-underline-offset: 0.25em;
+}
+.item-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(1rem, 3vw, 2.25rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: #fff;
+}
+.gallery-frame,
+.gallery-thumb {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+.gallery-arrow,
+.favorite {
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #fff;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.35rem;
+}
+.gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.gallery-arrow.previous {
+  left: 0.5rem;
+}
+.gallery-arrow.next {
+  right: 0.5rem;
+}
+.gallery-thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.gallery-thumbs button {
+  display: grid;
+  gap: 0.2rem;
+  width: 5rem;
+  padding: 0.3rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  font-size: 0.8rem;
+}
+.gallery-thumbs [aria-pressed='true'] {
+  border: 2px solid var(--accent);
+}
+.gallery-thumb {
+  border-radius: 0.35rem;
+}
+.item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+}
+.item-details h1 {
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+}
+.item-details h2 {
+  font-size: 1.15rem;
+}
+.item-rating {
+  color: var(--muted);
+}
+.item-rating span {
+  color: #8a5200;
+}
+.item-specs {
+  margin: 0 0 1.25rem;
+}
+.item-specs div {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.item-specs dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+.finish-swatch {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-right: 0.45rem;
+  vertical-align: baseline;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+}
+.item-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.item-actions strong {
+  margin-right: 0.35rem;
+  font-size: 1.5rem;
+}
+.item-cart-status {
+  margin: 0.65rem 0 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+.item-cart-status:empty {
+  margin: 0;
+}
+@media (max-width: 50rem) {
+  .item-card {
+    grid-template-columns: 1fr;
+  }
+}

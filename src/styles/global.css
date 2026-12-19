@@ -1,0 +1,56 @@
+:root {
+  --accent: #075c50;
+  --muted: #465e57;
+  --border: #dce7e3;
+  --border-strong: #8da69f;
+  --error: #a02b36;
+  --tint: #edf6f2;
+  --highlight: #e0f0e9;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #192d35;
+  background: #f5f8f7;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+.wrap {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.18;
+  margin: 0 0 0.65rem;
+}
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4.3rem);
+  letter-spacing: -0.045em;
+}
+.section,
+.catalog {
+  padding-block: 2.5rem;
+}
+.brand-label {
+  margin: 0 0 0.35rem;
+  color: #37665e;
+  font-size: 0.9rem;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

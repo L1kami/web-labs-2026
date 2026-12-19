@@ -1,0 +1,47 @@
+.site-header,
+.site-footer {
+  background: #fff;
+  padding-block: 1.15rem;
+  border-block: 1px solid var(--border);
+}
+.header-row,
+.site-header nav {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.header-row {
+  justify-content: space-between;
+}
+.brand {
+  font-size: 1.25rem;
+}
+nav a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+nav [aria-current='page'] {
+  color: var(--accent);
+  font-weight: 700;
+}
+.cart-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.cart-count {
+  display: grid;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  padding-inline: 0.35rem;
+  place-items: center;
+  border-radius: 1rem;
+  background: var(--highlight);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.site-footer {
+  color: var(--muted);
+}
