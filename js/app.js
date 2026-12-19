@@ -1,4 +1,4 @@
-// Mock data for the View page.
+// Mock data for the View page and the Edit page.
 const sensors = [
     { id: 1, name: "Air Quality Sensor", brand: "Airthings", power_usage: 2.5, price: 129.99 },
     { id: 2, name: "Smart Temperature Hub", brand: "Netatmo", power_usage: 1.2, price: 89.5 },
@@ -8,6 +8,27 @@ const sensors = [
 ];
 const formatPrice = (price) => `$${price.toFixed(2)}`;
 
+function showModal(message) {
+    const modal = document.getElementById("error-modal");
+    const messageElement = document.getElementById("modal-message");
+    if (!modal || !messageElement) return;
+    messageElement.textContent = message;
+    modal.hidden = false;
+    document.getElementById("modal-ok").focus();
+}
+function closeModal() {
+    const modal = document.getElementById("error-modal");
+    if (modal) modal.hidden = true;
+}
+function setupModal() {
+    const modal = document.getElementById("error-modal");
+    if (!modal) return;
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.getElementById("modal-ok").addEventListener("click", closeModal);
+    modal.addEventListener("click", (event) => {
+        if (event.target === modal) closeModal();
+    });
+}
 function renderSensors(collection) {
     const list = document.getElementById("sensor-list");
     if (!list) return;
@@ -23,6 +44,7 @@ function renderSensors(collection) {
             <p><strong>Brand:</strong> ${sensor.brand}</p>
             <p><strong>Power usage:</strong> ${sensor.power_usage} W</p>
             <p class="card-price">${formatPrice(sensor.price)}</p>
+            <a class="button button-quiet" href="edit.html?id=${sensor.id}">Edit details</a>
         </article>`).join("");
 }
 function setupViewPage() {
@@ -52,4 +74,27 @@ function setupViewPage() {
     });
     update();
 }
+function fillEditForm() {
+    const form = document.getElementById("edit-form");
+    if (!form) return;
+    const id = Number(new URLSearchParams(window.location.search).get("id")) || sensors[0].id;
+    const sensor = sensors.find((item) => item.id === id) || sensors[0];
+    Object.keys(sensor).forEach((key) => { if (form.elements[key]) form.elements[key].value = sensor[key]; });
+}
+function setupForm(id, action) {
+    const form = document.getElementById(id);
+    if (!form) return;
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+            showModal("Please complete every field with valid values before trying to submit.");
+            return;
+        }
+        showModal(`${action} is ready. Backend operations are outside the scope of this lab.`);
+    });
+}
+setupModal();
 setupViewPage();
+fillEditForm();
+setupForm("create-form", "The sensor");
+setupForm("edit-form", "Your changes");

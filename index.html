@@ -12,6 +12,8 @@
             <a class="brand" href="index.html">Smart Sensors</a>
             <nav aria-label="Main navigation">
                 <a class="active" href="index.html">View sensors</a>
+                <a href="create.html">Create sensor</a>
+                <a href="edit.html">Edit sensor</a>
             </nav>
         </div>
     </header>
@@ -23,6 +25,7 @@
                 <h1>IoT device collection</h1>
                 <p class="intro">Browse and manage a collection of smart sensors.</p>
             </div>
+            <a class="button button-primary" href="create.html">+ Add sensor</a>
         </section>
 
         <section class="toolbar" aria-label="Sensor controls">
@@ -44,6 +47,16 @@
         <p class="total-output" id="total-output" aria-live="polite"></p>
         <section class="sensor-grid" id="sensor-list" aria-live="polite"></section>
     </main>
+
+    <div class="modal-backdrop" id="error-modal" hidden>
+        <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" type="button" aria-label="Close error message">&times;</button>
+            <p class="eyebrow">Validation error</p>
+            <h2 id="modal-title">Please check your input</h2>
+            <p id="modal-message"></p>
+            <button class="button button-primary" id="modal-ok" type="button">Okay</button>
+        </section>
+    </div>
 
     <script src="js/app.js"></script>
 </body>
