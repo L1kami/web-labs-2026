@@ -1,6 +1,6 @@
-# Лабораторна робота №6. Головна сторінка на React
+# Лабораторна робота №7. Каталог і маршрутизація
 
-[Відкрити сайт](https://ymatviiv-web-2026-lab-6.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
+[Відкрити сайт](https://ymatviiv-web-2026-lab-7.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
 
 ## Локальний запуск
 
