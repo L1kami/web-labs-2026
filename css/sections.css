@@ -34,6 +34,7 @@
   color: #606b74;
   font-size: 12px;
   font-weight: 600;
+  transition: color var(--ease-standard), background-color var(--ease-standard), transform var(--ease-standard);
 }
 
 .materials__link:hover {
@@ -91,11 +92,29 @@
   row-gap: 30px;
 }
 
+.feature-card {
+  animation: rise-in 600ms both;
+}
 
+.feature-card:nth-child(2) {
+  animation-delay: 70ms;
+}
 
+.feature-card:nth-child(3) {
+  animation-delay: 140ms;
+}
 
+.feature-card:nth-child(4) {
+  animation-delay: 210ms;
+}
 
+.feature-card:nth-child(5) {
+  animation-delay: 280ms;
+}
 
+.feature-card:nth-child(6) {
+  animation-delay: 350ms;
+}
 
 .feature-card__title {
   margin: 0 0 3px;
@@ -103,6 +122,7 @@
   font-size: 19px;
   font-weight: 900;
   line-height: 1.35;
+  transition: color var(--ease-standard), transform var(--ease-standard);
 }
 
 .feature-card:hover .feature-card__title {
@@ -115,4 +135,73 @@
   color: var(--color-muted);
   font-size: 12px;
   line-height: 1.85;
+}
+
+@media (max-width: 767px) {
+  .materials__inner {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .materials__copy {
+    width: min(calc(100% - var(--page-gutter) * 2), var(--content-width));
+    margin-inline: auto;
+    padding: 54px 0 40px;
+  }
+
+  .materials__text {
+    margin-bottom: 24px;
+  }
+
+  .materials__image {
+    min-height: 300px;
+    max-height: 420px;
+  }
+
+  .innovation__inner {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .innovation__columns {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 14px;
+  }
+
+  .features__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-block: 42px;
+  }
+
+  .features__image {
+    max-height: 460px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .materials__inner {
+    width: calc(100% - 189px);
+    margin-left: var(--page-gutter);
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .features__grid {
+    width: calc(100% + 25px);
+    column-gap: clamp(24px, 3.5vw, 48px);
+  }
+}
+
+@media (max-width: 420px) {
+  .features__grid {
+    column-gap: 18px;
+    row-gap: 24px;
+  }
+
+  .feature-card__title {
+    font-size: 17px;
+  }
 }

@@ -24,6 +24,7 @@
   align-items: center;
   gap: clamp(28px, 6vw, 72px);
   top: -19px;
+  animation: rise-in 700ms both;
 }
 
 .hero__copy {
@@ -59,6 +60,7 @@
   gap: 10px;
   font-size: 12px;
   font-weight: 600;
+  transition: transform var(--ease-standard), opacity var(--ease-standard);
 }
 
 .hero__movie:hover {
@@ -74,6 +76,7 @@
   place-items: center;
   border-radius: 50%;
   background: #fff;
+  transition: transform var(--ease-standard);
 }
 
 .hero__movie:hover .hero__play {
@@ -87,4 +90,39 @@
   border-top: 5px solid transparent;
   border-bottom: 5px solid transparent;
   border-left: 7px solid var(--color-deep);
+}
+
+@media (min-width: 1600px) {
+  .hero {
+    min-height: min(780px, 88svh);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 650px;
+    min-height: min(760px, 100svh);
+    background-position: 57% center;
+  }
+
+  .hero__backdrop {
+    background: linear-gradient(90deg, rgb(20 29 31 / 68%), rgb(28 38 40 / 40%));
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    top: 0;
+    padding-top: 70px;
+  }
+
+  .hero__eyebrow {
+    margin-bottom: 8px;
+  }
+
+  .hero__title {
+    max-width: 450px;
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.1;
+  }
 }

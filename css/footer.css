@@ -17,6 +17,7 @@
   color: rgb(255 255 255 / 68%);
   font-size: 11px;
   font-weight: 600;
+  transition: color var(--ease-standard);
 }
 
 .site-footer__email:hover,
@@ -35,4 +36,21 @@
 .site-footer__links {
   display: flex;
   gap: 30px;
+}
+
+@media (max-width: 600px) {
+  .site-footer__inner {
+    width: min(calc(100% - var(--page-gutter) * 2), 1300px);
+    min-height: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 28px;
+    padding-block: 25px;
+  }
+
+  .site-footer__brand {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+  }
 }

@@ -5,6 +5,7 @@
 }
 
 html {
+  scroll-behavior: smooth;
   scroll-padding-top: 76px;
 }
 
@@ -49,4 +50,15 @@ a:focus-visible {
 ::selection {
   background: #c4d0cc;
   color: var(--color-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
