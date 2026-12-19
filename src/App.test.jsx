@@ -23,8 +23,38 @@ test('renders all original sensors at the direct Catalog route', () => {
   for (const sensor of sensors) {
     expect(list.getByRole('heading', { name: sensor.name })).toBeTruthy();
   }
-  expect(screen.getByRole('searchbox').disabled).toBe(true);
-  expect(screen.getByRole('combobox').disabled).toBe(true);
+  expect(screen.getByRole('searchbox').disabled).toBe(false);
+  expect(screen.getByRole('combobox', { name: 'Brand' }).disabled).toBe(false);
+});
+
+test('expands and collapses the Home list without changing the route', () => {
+  render(<App />);
+  expect(screen.getAllByRole('listitem')).toHaveLength(3);
+  fireEvent.click(screen.getByRole('button', { name: 'View more' }));
+  expect(screen.getAllByRole('listitem')).toHaveLength(5);
+  expect(window.location.pathname).toBe('/');
+  fireEvent.click(screen.getByRole('button', { name: 'Show less' }));
+  expect(screen.getAllByRole('listitem')).toHaveLength(3);
+});
+
+test('combines text search with filters and opens the correct Item', () => {
+  window.history.replaceState(null, '', '/catalog');
+  render(<App />);
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: '  PUDDLES  ' } });
+  fireEvent.change(screen.getByLabelText('Brand'), { target: { value: 'Aqara' } });
+  fireEvent.change(screen.getByLabelText('Max. price ($)'), { target: { value: '40' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Apply filters' }));
+  expect(screen.getAllByRole('listitem')).toHaveLength(1);
+  fireEvent.click(screen.getByRole('link', { name: 'View more about Water Leak Detector' }));
+  expect(window.location.pathname).toBe('/catalog/3');
+  expect(screen.getByRole('heading', { name: 'Water Leak Detector' })).toBeTruthy();
+  expect(screen.getByText('0.8 W')).toBeTruthy();
+});
+
+test('handles a missing Item route', () => {
+  window.history.replaceState(null, '', '/catalog/999');
+  render(<App />);
+  expect(screen.getByRole('heading', { name: 'Sensor not found' })).toBeTruthy();
 });
 
 test('links back to Home from an unknown route', () => {

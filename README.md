@@ -1,6 +1,6 @@
-# Лабораторна робота №7. Каталог і маршрутизація
+# Лабораторна робота №8. Фільтри та сторінка датчика
 
-[Відкрити сайт](https://ymatviiv-web-2026-lab-7.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
+[Відкрити сайт](https://ymatviiv-web-2026-lab-8.vercel.app) · [Усі роботи](https://github.com/L1kami/web-labs-2026)
 
 ## Локальний запуск
 

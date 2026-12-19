@@ -1,4 +1,5 @@
 import PrimaryButton from './PrimaryButton';
+import SensorImage from './SensorImage';
 
 export default function Hero({ catalogAction }) {
   return <section className="hero">
@@ -7,6 +8,6 @@ export default function Hero({ catalogAction }) {
       <p>Explore connected devices for indoor air, temperature, water leaks, motion and energy use.</p>
       {catalogAction ?? <PrimaryButton disabled>Browse catalog</PrimaryButton>}
     </div>
-    <div className="sensor-display" aria-hidden="true"><span /><span /><span /></div>
+    <SensorImage photo="collection" label="Three smart sensors for the home" />
   </section>;
 }

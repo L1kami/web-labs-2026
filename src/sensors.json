@@ -1,7 +1,27 @@
 [
-  { "id": 1, "name": "Air Quality Sensor", "brand": "Airthings", "power_usage": 2.5, "price": 129.99 },
-  { "id": 2, "name": "Smart Temperature Hub", "brand": "Netatmo", "power_usage": 1.2, "price": 89.5 },
-  { "id": 3, "name": "Water Leak Detector", "brand": "Aqara", "power_usage": 0.8, "price": 34.99 },
-  { "id": 4, "name": "Motion & Light Sensor", "brand": "Philips Hue", "power_usage": 1.5, "price": 49 },
-  { "id": 5, "name": "Energy Monitor", "brand": "Shelly", "power_usage": 3.8, "price": 74.95 }
+  {
+    "id": 1, "name": "Air Quality Sensor", "brand": "Airthings", "power_usage": 2.5, "price": 129.99,
+    "rating": 4.8, "type": "Indoor air", "finish": "Ivory", "swatch": "#e7e1d3", "photo": "air",
+    "description": "Monitor indoor air quality in shared spaces, bedrooms and home offices."
+  },
+  {
+    "id": 2, "name": "Smart Temperature Hub", "brand": "Netatmo", "power_usage": 1.2, "price": 89.5,
+    "rating": 4.4, "type": "Room temperature", "finish": "Graphite", "swatch": "#3a3d40", "photo": "temperature",
+    "description": "Track room temperature throughout the day and spot changes in indoor comfort."
+  },
+  {
+    "id": 3, "name": "Water Leak Detector", "brand": "Aqara", "power_usage": 0.8, "price": 34.99,
+    "rating": 4.7, "type": "Water detection", "finish": "Ivory", "swatch": "#e7e1d3", "photo": "water",
+    "description": "Detect puddles early near sinks, pipes or a washing machine."
+  },
+  {
+    "id": 4, "name": "Motion & Light Sensor", "brand": "Philips Hue", "power_usage": 1.5, "price": 49,
+    "rating": 4.6, "type": "Motion and lighting", "finish": "Cream", "swatch": "#eee9db", "photo": "motion",
+    "description": "Sense movement and ambient light for routines in hallways and other frequently used spaces."
+  },
+  {
+    "id": 5, "name": "Energy Monitor", "brand": "Shelly", "power_usage": 3.8, "price": 74.95,
+    "rating": 4.2, "type": "Energy monitoring", "finish": "Deep teal", "swatch": "#22434a", "photo": "energy",
+    "description": "Track electricity consumption and compare changes in household energy use."
+  }
 ]

@@ -1,6 +1,6 @@
-export default function SearchField({ label, placeholder }) {
+export default function SearchField({ label, placeholder, value, onChange }) {
   return <label className="field">
     {label}
-    <input type="search" placeholder={placeholder} disabled />
+    <input type="search" placeholder={placeholder} value={value} onChange={onChange} />
   </label>;
 }
